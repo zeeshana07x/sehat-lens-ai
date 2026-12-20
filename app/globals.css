@@ -1,6 +1,61 @@
 @import "tailwindcss";
-:root{--bg:#f2f9f4;--ink:#0f2a1d;--mute:#4d6b5a;--brand:#008a43;--brand-ink:#fff;--hl:#c4f1d5;--card:#e3f2e8;--hdr:#008a43;--hdt:#fff;--warn:#a95d00;--bad:#c8173f;--good:#0d7646;--line:#9cc4ad;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--bg:#0b1a12;--ink:#e3f5ea;--mute:#9cc4ad;--brand:#3ddc84;--brand-ink:#0b1a12;--card:#12291c;--hdr:#12291c;--hdt:#e3f5ea;--warn:#ffb45e;--bad:#ff7d98;--good:#62d79c;--line:#3b6b52}}
-@theme inline{--color-bg:var(--bg);--color-ink:var(--ink);--color-mute:var(--mute);--color-brand:var(--brand);--color-brand-ink:var(--brand-ink);--color-hl:var(--hl);--color-card:var(--card);--color-hdr:var(--hdr);--color-hdt:var(--hdt);--color-warn:var(--warn);--color-bad:var(--bad);--color-good:var(--good);--color-line:var(--line);--font-sans:var(--f-sans),system-ui,sans-serif;--font-urdu:var(--f-urdu),serif}
-body{padding-bottom:env(safe-area-inset-bottom,0px)}
-:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+
+:root {
+    --bg: #f2f9f4;
+    --ink: #0f2a1d;
+    --mute: #4d6b5a;
+    --brand: #008a43;
+    --brand-ink: #fff;
+    --hl: #c4f1d5;
+    --card: #e3f2e8;
+    --hdr: #008a43;
+    --hdt: #fff;
+    --warn: #a95d00;
+    --bad: #c8173f;
+    --good: #0d7646;
+    --line: #9cc4ad;
+    color-scheme: light
+}
+
+:root[data-theme="dark"] {
+    --bg: #0b1a12;
+    --ink: #e3f5ea;
+    --mute: #9cc4ad;
+    --brand: #3ddc84;
+    --brand-ink: #0b1a12;
+    --card: #12291c;
+    --hdr: #12291c;
+    --hdt: #e3f5ea;
+    --warn: #ffb45e;
+    --bad: #ff7d98;
+    --good: #62d79c;
+    --line: #3b6b52;
+    color-scheme: dark
+}
+
+@theme inline {
+    --color-bg: var(--bg);
+    --color-ink: var(--ink);
+    --color-mute: var(--mute);
+    --color-brand: var(--brand);
+    --color-brand-ink: var(--brand-ink);
+    --color-hl: var(--hl);
+    --color-card: var(--card);
+    --color-hdr: var(--hdr);
+    --color-hdt: var(--hdt);
+    --color-warn: var(--warn);
+    --color-bad: var(--bad);
+    --color-good: var(--good);
+    --color-line: var(--line);
+    --font-sans: var(--f-sans), system-ui, sans-serif;
+    --font-urdu: var(--f-urdu), serif
+}
+
+body {
+    padding-bottom: env(safe-area-inset-bottom, 0px)
+}
+
+:focus-visible {
+    outline: 3px solid var(--brand);
+    outline-offset: 2px
+}
