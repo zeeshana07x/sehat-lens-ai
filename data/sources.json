@@ -1,0 +1,82 @@
+[
+ {
+  "id": "who-covid-myths",
+  "org": "World Health Organization",
+  "title": "COVID-19 advice for the public: Mythbusters",
+  "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters",
+  "excerpt": "Key points (paraphrased): WHO says there is currently no licensed medicine that cures COVID-19 and no guidance to use micronutrient supplements as a treatment. People with symptoms should contact a health care provider or a COVID-19 hotline. Hot or sunny weather does not protect against the virus. Antibiotics do not work against viruses. The WHO myth-buster series also states that adding hot pepper to food cannot prevent or cure COVID-19.",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "cdc-antibiotics",
+  "org": "CDC",
+  "title": "Healthy Habits: Antibiotic Do's and Don'ts",
+  "url": "https://www.cdc.gov/antibiotic-use/about.html",
+  "excerpt": "Key points (paraphrased): Antibiotics only treat certain infections caused by bacteria. They do not treat viral illnesses such as colds and runny noses (even with thick yellow or green mucus), flu, most sore throats other than strep, and most chest colds. An antibiotic will not make a person with a virus feel better, and unneeded antibiotics can still cause side effects and contribute to antimicrobial resistance. If prescribed, take them exactly as directed.",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "nih-vitamin-d",
+  "org": "NIH Office of Dietary Supplements",
+  "title": "Vitamin D: Fact Sheet for Consumers",
+  "url": "https://ods.od.nih.gov/factsheets/vitamind-consumer/",
+  "excerpt": "Key points (paraphrased): People get vitamin D from food, sunshine and supplements, and a blood test measures the level. Deficiency causes rickets in children and osteomalacia (bone pain and muscle weakness) in teens and adults. Vitamin D with calcium supports bone health. Very high levels, almost always from supplements, can be harmful and in extreme cases cause kidney failure. Supplements do not help with weight loss. The sheet does not list tiredness as a symptom of deficiency.",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "nih-vitamin-d-lab",
+  "org": "NIH Office of Dietary Supplements",
+  "title": "Vitamin D: Fact Sheet for Health Professionals",
+  "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+  "excerpt": "Key points (paraphrased): Blood 25(OH)D is the main marker of vitamin D status. A level of 20 ng/mL (50 nmol/L) or more is considered adequate for most people; below 12 ng/mL (30 nmol/L) is linked to deficiency; 12 to under 20 ng/mL may be inadequate for some. Experts have not firmly settled the ideal level. Different lab methods can give falsely high or low results, so the same sample can read differently between labs. The Endocrine Society does not recommend routine testing of healthy people.",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "who-diabetes",
+  "org": "World Health Organization",
+  "title": "Diabetes fact sheet",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+  "excerpt": "Key points (paraphrased): Diabetes is a long-term condition with raised blood glucose that over time damages the heart, blood vessels, eyes, kidneys and nerves. Type 1 involves a lack of insulin and needs insulin treatment. Type 2 is over 95% of cases, results from the body using insulin poorly, and is often preventable; risk factors include excess weight, inactivity and genetics. Symptoms such as strong thirst and frequent urination can be mild for years in type 2. Care includes glucose and blood pressure control and foot care.",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "who-anaemia",
+  "org": "World Health Organization",
+  "title": "Anaemia fact sheet",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+  "excerpt": "Key points (paraphrased): Anaemia means too few red blood cells or too little haemoglobin to carry oxygen. It is diagnosed using haemoglobin thresholds that depend on age, sex and pregnancy status, and it is a sign of an underlying problem. Causes include nutrient shortages (iron deficiency is the most common), infections such as malaria, chronic inflammation, heavy periods, pregnancy and childbirth blood loss, and inherited disorders such as thalassaemia. Symptoms are non-specific: tiredness, weakness, dizziness, breathlessness. Treatment depends on the cause; supplements only if a health-care provider recommends them.",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "niddk-kidney-stones",
+  "org": "NIDDK (NIH)",
+  "title": "Kidney Stones",
+  "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones",
+  "excerpt": "Key points (paraphrased): Kidney stones are hard, pebble-like pieces that form in the kidneys when urine has high levels of certain minerals. They range from grain-of-sand size to rarely golf-ball size. Calcium stones are the most common; other types are uric acid, struvite and cystine. Treatment depends on size, location and composition, and a health professional may remove or break up a stone. Drinking enough water, adjusting diet (sodium, animal protein, calcium, oxalate) or medicines may prevent them. Severe pain or bleeding needs prompt care. The page does not mention garlic water.",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "who-dengue",
+  "org": "World Health Organization",
+  "title": "Dengue and severe dengue",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+  "excerpt": "Key points (paraphrased): Dengue is a mosquito-borne viral infection. Most people have mild or no symptoms and recover in 1 to 2 weeks. There is no specific antiviral treatment; patients should rest, drink fluids and can use paracetamol for fever and pain, while ibuprofen and aspirin should be avoided because they can raise bleeding risk. Warning signs, often 3 to 7 days after first symptoms and as fever falls, include severe stomach pain, persistent vomiting, bleeding gums, rapid breathing and blood in vomit or stool; these need urgent medical care. Prevention relies on avoiding mosquito bites and vector control.",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "who-hypertension",
+  "org": "World Health Organization",
+  "title": "Hypertension fact sheet",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+  "excerpt": "Key points (paraphrased): Hypertension is blood pressure of 140/90 mmHg or higher. It often has no symptoms, and the only way to detect it is to have blood pressure measured. Untreated, it can lead to heart disease, stroke and kidney disease. Lifestyle changes such as a low-salt diet, weight loss, physical activity and quitting tobacco can lower blood pressure, but many people still need medicines prescribed by a health professional.",
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "who-vaccines-autism",
+  "org": "World Health Organization",
+  "title": "WHO expert group's new analysis reaffirms there is no link between vaccines and autism",
+  "url": "https://www.who.int/news/item/11-12-2025-who-expert-group-s-new-analysis-reaffirms-there-is-no-link-between-vaccines-and-autism",
+  "excerpt": "Key points (paraphrased): In December 2025 WHO's Global Advisory Committee on Vaccine Safety published a new review of the evidence and found no causal link between vaccines and autism spectrum disorder, including vaccines containing thiomersal or aluminium. This repeats the conclusions of earlier reviews in 2002, 2004 and 2012. Like any medical product vaccines can cause side effects, which WHO monitors, but autism is not one of them.",
+  "checked": "2026-12-19"
+ }
+]
